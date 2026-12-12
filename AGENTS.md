@@ -1,6 +1,4 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+# Minimal JSON Formatter
 
 ## Project Overview
 
@@ -127,3 +125,7 @@ When adding features to this project:
 - Use inline styles with CSS variables for theme-aware colors
 - Neo-brutalist aesthetic: thick borders (4px), high contrast colors, bold typography, 3D button effects
 - Maintain responsive design: test layouts at desktop (lg:) and mobile breakpoints
+
+## Check the result
+
+Check a nested JSON value and malformed input after formatter changes. Confirm that formatting preserves the parsed value and that the user can correct invalid input.
